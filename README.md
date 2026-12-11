@@ -2,6 +2,9 @@
 
 GitHub App for translation forks. Once a day it reads the last 24 hours of commits in the upstream repo, and opens one issue in your fork listing the changed files, labeled and assigned to you.
 
+> [!IMPORTANT]
+> **No crypto token.** This project has no coin or token, and never will. Any token using its name or mine (for example on pump.fun) is not mine: I did not create it, I don't endorse it, and I take no money from it. Don't buy it.
+
 ## What it does
 
 - Opens one issue titled `New changes from the Angular Repository`. While it is open, each run adds a comment with what is new since the last check, or says there is nothing new.
